@@ -1,9 +1,9 @@
-# Homebrew cask template. scripts/release.sh fills in 0.1.14 and 582f4eb532faa219ebe660a35514d01489d9c54ed587e6bc93ac66c4abde75a6
+# Homebrew cask template. scripts/release.sh fills in 0.1.15 and b09dc1bedd5e0eadd15c2553085003967ee40da9c947f513d3b0750e1a05e4fb
 # and writes dist/perch.rb, which each GitHub Release carries. The release
 # workflow's tap job copies it to wkoutre/homebrew-tap as Casks/perch.rb.
 cask "perch" do
-  version "0.1.14"
-  sha256 "582f4eb532faa219ebe660a35514d01489d9c54ed587e6bc93ac66c4abde75a6"
+  version "0.1.15"
+  sha256 "b09dc1bedd5e0eadd15c2553085003967ee40da9c947f513d3b0750e1a05e4fb"
 
   url "https://github.com/wkoutre/perch/releases/download/v#{version}/Perch-#{version}.zip"
   name "Perch"
