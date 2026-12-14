@@ -1,9 +1,9 @@
-# Homebrew cask template. scripts/release.sh fills in 1.0.44 and 9e88ce44cdeae1c3387351a3927f98f513f94be9c28c3079588be4332590deeb
+# Homebrew cask template. scripts/release.sh fills in 1.0.45 and d9baf91d008c1df9de9dcfe4a0fc792c32d5f1beee0286f336519dea624814a7
 # and writes dist/betterlink.rb, which each GitHub Release carries. It goes in
 # the wkoutre/homebrew-tap repo as Casks/betterlink.rb (RELEASING.md).
 cask "betterlink" do
-  version "1.0.44"
-  sha256 "9e88ce44cdeae1c3387351a3927f98f513f94be9c28c3079588be4332590deeb"
+  version "1.0.45"
+  sha256 "d9baf91d008c1df9de9dcfe4a0fc792c32d5f1beee0286f336519dea624814a7"
 
   url "https://github.com/wkoutre/betterlink/releases/download/v#{version}/betterlink-#{version}.zip"
   name "betterlink"
