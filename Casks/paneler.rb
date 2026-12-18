@@ -1,9 +1,9 @@
-# Homebrew cask template. scripts/release.sh fills in 0.1.27 and 2d0cb2834290887198cc3114b77819df72c8837f1eafe7d39e6709260d175d95
+# Homebrew cask template. scripts/release.sh fills in 0.1.28 and 43d06c6e472c5c9cab127654837dacff6868796087d358329cc5cb76322dddd7
 # and writes dist/paneler.rb, which each GitHub Release carries. The release
 # workflow's tap job copies it to wkoutre/homebrew-tap as Casks/paneler.rb.
 cask "paneler" do
-  version "0.1.27"
-  sha256 "2d0cb2834290887198cc3114b77819df72c8837f1eafe7d39e6709260d175d95"
+  version "0.1.28"
+  sha256 "43d06c6e472c5c9cab127654837dacff6868796087d358329cc5cb76322dddd7"
 
   url "https://github.com/wkoutre/paneler/releases/download/v#{version}/Paneler-#{version}.zip"
   name "Paneler"
